@@ -1,0 +1,6 @@
+@SneakerShop_HostAddress = http://localhost:5020
+
+GET {{SneakerShop_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
